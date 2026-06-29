@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RobuxStore - Beli Robux Murah & Aman</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        roblox: {
+                            red: '#E33539',
+                            dark: '#1A1A1A',
+                            darker: '#111111',
+                            card: '#242424'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+        .hexagon {
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        }
+    </style>
+</head>
+<body class="bg-roblox-darker text-white font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-roblox-dark/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-white hexagon flex items-center justify-center">
+                        <div class="w-4 h-4 border-4 border-roblox-darker"></div>
+                    </div>
+                    <span class="font-bold text-xl tracking-wider">Rbx<span class="text-blue-500">Store</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Beranda</a>
+                        <a href="#products" class="hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Produk</a>
+                        <a href="#cara-kerja" class="hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Cara Kerja</a>
+                        <a href="#testimoni" class="hover:text-blue-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Testimoni</a>
+                    </div>
+                </div>
+                <div>
+                    <a href="#products" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-bold text-sm transition-all shadow-lg shadow-blue-500/30">
+                        Beli Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-blue-900/20 to-transparent pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">
+                Top Up Robux <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Cepat, Murah, & Aman</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+                Penuhi kebutuhan gaming kamu. Kami menyediakan layanan pengisian Robux instan tanpa password dengan harga terbaik di Indonesia.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#products" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-[0_0_20px_rgba(37,99,235,0.4)] flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-cart-shopping"></i> Lihat Harga
+                </a>
+                <a href="#cara-kerja" class="bg-gray-800 hover:bg-gray-700 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-circle-info"></i> Cara Pembelian
+                </a>
+            </div>
+            
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto text-center">
+                <div class="bg-roblox-card p-4 rounded-2xl border border-gray-800">
+                    <h3 class="text-2xl font-bold text-blue-400">99.9%</h3>
+                    <p class="text-gray-400 text-sm">Sukses Rate</p>
+                </div>
+                <div class="bg-roblox-card p-4 rounded-2xl border border-gray-800">
+                    <h3 class="text-2xl font-bold text-blue-400">< 5 Menit</h3>
+                    <p class="text-gray-400 text-sm">Proses Cepat</p>
+                </div>
+                <div class="bg-roblox-card p-4 rounded-2xl border border-gray-800">
+                    <h3 class="text-2xl font-bold text-blue-400">10k+</h3>
+                    <p class="text-gray-400 text-sm">Pelanggan Aktif</p>
+                </div>
+                <div class="bg-roblox-card p-4 rounded-2xl border border-gray-800">
+                    <h3 class="text-2xl font-bold text-blue-400">24/7</h3>
+                    <p class="text-gray-400 text-sm">Customer Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-roblox-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Pilih Nominal Robux</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Package 1 -->
+                <div class="bg-roblox-card rounded-2xl border border-gray-700 p-6 hover:-translate-y-2 hover:border-blue-500 transition-all duration-300 group cursor-pointer">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 hexagon flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                            <span class="text-2xl font-bold text-white shadow-sm">R$</span>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-2">400 Robux</h3>
+                    <p class="text-gray-400 text-center text-sm mb-6">Pengiriman via Gamepass/Group</p>
+                    <div class="text-center mb-6">
+                        <span class="text-3xl font-extrabold text-white">Rp 70.000</span>
+                    </div>
+                    <button onclick="openCheckout('400', '70.000')" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-colors">
+                        Beli Sekarang
+                    </button>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="bg-roblox-card rounded-2xl border border-blue-500 p-6 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)] transition-all duration-300 group cursor-pointer relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-xs font-bold px-3 py-1 rounded-bl-lg">TERLARIS</div>
+                    <div class="flex justify-center mb-6 mt-2">
+                        <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 hexagon flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                            <span class="text-2xl font-bold text-white shadow-sm">R$</span>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-2">800 Robux</h3>
+                    <p class="text-gray-400 text-center text-sm mb-6">Pengiriman via Gamepass/Group</p>
+                    <div class="text-center mb-6">
+                        <span class="text-3xl font-extrabold text-white">Rp 135.000</span>
+                    </div>
+                    <button onclick="openCheckout('800', '135.000')" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-colors">
+                        Beli Sekarang
+                    </button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-roblox-card rounded-2xl border border-gray-700 p-6 hover:-translate-y-2 hover:border-purple-500 transition-all duration-300 group cursor-pointer">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 hexagon flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                            <span class="text-2xl font-bold text-white shadow-sm">R$</span>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-2">1,700 Robux</h3>
+                    <p class="text-gray-400 text-center text-sm mb-6">Pengiriman via Gamepass/Group</p>
+                    <div class="text-center mb-6">
+                        <span class="text-3xl font-extrabold text-white">Rp 280.000</span>
+                    </div>
+                    <button onclick="openCheckout('1700', '280.000')" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-colors">
+                        Beli Sekarang
+                    </button>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="bg-roblox-card rounded-2xl border border-gray-700 p-6 hover:-translate-y-2 hover:border-yellow-500 transition-all duration-300 group cursor-pointer">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 hexagon flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                            <span class="text-2xl font-bold text-white shadow-sm">R$</span>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-2">4,500 Robux</h3>
+                    <p class="text-gray-400 text-center text-sm mb-6">Pengiriman via Gamepass/Group</p>
+                    <div class="text-center mb-6">
+                        <span class="text-3xl font-extrabold text-white">Rp 720.000</span>
+                    </div>
+                    <button onclick="openCheckout('4500', '720.000')" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-colors">
+                        Beli Sekarang
+                    </button>
+                </div>
+            </div>
+            
+            <div class="mt-10 text-center">
+                <p class="text-gray-400 text-sm">* Harga dapat berubah sewaktu-waktu. Butuh nominal lain? <a href="#" class="text-blue-400 hover:underline">Hubungi Admin</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section id="cara-kerja" class="py-20 bg-roblox-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Cara Pembelian</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-roblox-card p-8 rounded-2xl border border-gray-800 text-center relative">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 absolute -top-6 left-1/2 transform -translate-x-1/2 border-4 border-roblox-darker">1</div>
+                    <i class="fa-solid fa-hand-pointer text-4xl text-blue-400 mb-4 mt-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Pilih Nominal</h3>
+                    <p class="text-gray-400">Pilih jumlah Robux yang ingin Anda beli pada daftar produk di atas.</p>
+                </div>
+                
+                <div class="bg-roblox-card p-8 rounded-2xl border border-gray-800 text-center relative">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 absolute -top-6 left-1/2 transform -translate-x-1/2 border-4 border-roblox-darker">2</div>
+                    <i class="fa-solid fa-credit-card text-4xl text-blue-400 mb-4 mt-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Lakukan Pembayaran</h3>
+                    <p class="text-gray-400">Masukkan username Roblox Anda dan selesaikan pembayaran melalui e-wallet atau bank.</p>
+                </div>
+
+                <div class="bg-roblox-card p-8 rounded-2xl border border-gray-800 text-center relative">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-6 absolute -top-6 left-1/2 transform -translate-x-1/2 border-4 border-roblox-darker">3</div>
+                    <i class="fa-solid fa-check-circle text-4xl text-green-400 mb-4 mt-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Robux Masuk</h3>
+                    <p class="text-gray-400">Robux akan otomatis masuk ke akun Anda atau melalui sistem pending (3-5 hari tergantung metode).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-gray-800 text-center md:text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-4">
+                        <div class="w-6 h-6 bg-white hexagon flex items-center justify-center">
+                            <div class="w-3 h-3 border-4 border-black"></div>
+                        </div>
+                        <span class="font-bold text-xl">Rbx<span class="text-blue-500">Store</span></span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4">Platform terpercaya untuk memenuhi kebutuhan top up Robux Anda dengan cepat, aman, dan harga bersahabat.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Link Cepat</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-blue-400">Beranda</a></li>
+                        <li><a href="#products" class="hover:text-blue-400">Daftar Harga</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Hubungi Kami</h4>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-400 transition-colors">
+                            <i class="fa-brands fa-discord"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-pink-600 transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 RbxStore. Hak Cipta Dilindungi.</p>
+                <p class="mt-2 md:mt-0 max-w-lg text-center md:text-right">
+                    Disclaimer: Kami tidak berafiliasi, disponsori, atau didukung secara resmi oleh Roblox Corporation. "Roblox" dan "Robux" adalah merek dagang terdaftar dari Roblox Corporation.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal (Hidden by default) -->
+    <div id="checkout-modal" class="fixed inset-0 z-[100] hidden">
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeCheckout()"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-md p-4">
+            <div class="bg-roblox-darker rounded-2xl border border-gray-700 shadow-2xl overflow-hidden">
+                <!-- Modal Header -->
+                <div class="bg-gray-800 px-6 py-4 flex justify-between items-center border-b border-gray-700">
+                    <h3 class="text-lg font-bold text-white">Detail Pesanan</h3>
+                    <button onclick="closeCheckout()" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa-solid fa-xmark text-xl"></i>
+                    </button>
+                </div>
+                
+                <!-- Modal Body -->
+                <div class="p-6">
+                    <div id="checkout-form-container">
+                        <div class="flex justify-between items-center bg-gray-800/50 p-4 rounded-xl mb-6">
+                            <div>
+                                <p class="text-sm text-gray-400">Produk</p>
+                                <p id="modal-package" class="font-bold text-blue-400 text-lg">0 Robux</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-sm text-gray-400">Harga</p>
+                                <p id="modal-price" class="font-bold text-white text-lg">Rp 0</p>
+                            </div>
+                        </div>
+
+                        <!-- Notification Box (Hidden) -->
+                        <div id="error-message" class="hidden bg-red-900/30 border border-red-500 text-red-200 px-4 py-3 rounded-xl mb-4 text-sm flex items-start gap-2">
+                            <i class="fa-solid fa-circle-exclamation mt-0.5"></i>
+                            <span id="error-text">Terjadi kesalahan.</span>
+                        </div>
+
+                        <form id="checkout-form" onsubmit="processPayment(event)">
+                            <div class="mb-4">
+                                <label for="roblox-username" class="block text-sm font-medium text-gray-400 mb-2">Username Roblox</label>
+                                <div class="relative">
+                                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                        <i class="fa-solid fa-user text-gray-500"></i>
+                                    </div>
+                                    <input type="text" id="roblox-username" placeholder="Masukkan username..." class="w-full pl-10 pr-3 py-3 bg-gray-800 border border-gray-700 rounded-xl focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 text-white placeholder-gray-500 transition-colors">
+                                </div>
+                                <p class="text-xs text-gray-500 mt-2">* Pastikan username benar. Kami tidak meminta password Anda.</p>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-400 mb-2">Metode Pembayaran</label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="payment" value="qris" class="peer sr-only" checked>
+                                        <div class="p-3 border border-gray-700 rounded-xl peer-checked:border-blue-500 peer-checked:bg-blue-900/20 text-center text-sm font-medium hover:border-gray-500 transition-colors">
+                                            QRIS (Gopay/Ovo/Dana)
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="payment" value="va" class="peer sr-only">
+                                        <div class="p-3 border border-gray-700 rounded-xl peer-checked:border-blue-500 peer-checked:bg-blue-900/20 text-center text-sm font-medium hover:border-gray-500 transition-colors">
+                                            Virtual Account
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-all shadow-lg shadow-blue-500/30 flex justify-center items-center gap-2">
+                                <i class="fa-solid fa-shield-halved"></i> Bayar Sekarang
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Success State (Hidden initially) -->
+                    <div id="success-state" class="hidden text-center py-6">
+                        <div class="w-20 h-20 bg-green-900/30 border border-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-check text-4xl text-green-400"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-white mb-2">Pesanan Diproses!</h4>
+                        <p class="text-gray-400 text-sm mb-6">Mengarahkan Anda ke halaman pembayaran QRIS...</p>
+                        <div class="w-8 h-8 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Modal functions
+        const modal = document.getElementById('checkout-modal');
+        const errorBox = document.getElementById('error-message');
+        const errorText = document.getElementById('error-text');
+        
+        function openCheckout(amount, price) {
+            document.getElementById('modal-package').innerText = amount + " Robux";
+            document.getElementById('modal-price').innerText = "Rp " + price;
+            
+            // Reset form state
+            document.getElementById('roblox-username').value = '';
+            errorBox.classList.add('hidden');
+            document.getElementById('checkout-form-container').classList.remove('hidden');
+            document.getElementById('success-state').classList.add('hidden');
+            
+            // Show modal
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeCheckout() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        }
+
+        function processPayment(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('roblox-username').value.trim();
+            
+            // Simple validation without using alert()
+            if (!username) {
+                errorBox.classList.remove('hidden');
+                errorText.innerText = "Mohon masukkan Username Roblox Anda terlebih dahulu!";
+                return;
+            }
+            if (username.length < 3) {
+                errorBox.classList.remove('hidden');
+                errorText.innerText = "Username terlalu pendek. Pastikan username valid.";
+                return;
+            }
+
+            // Hide error if valid
+            errorBox.classList.add('hidden');
+
+            // Simulate form processing & API call
+            document.getElementById('checkout-form-container').classList.add('hidden');
+            document.getElementById('success-state').classList.remove('hidden');
+
+            // Mockup redirection to payment gateway
+            setTimeout(() => {
+                closeCheckout();
+                // In a real app, you would redirect to Midtrans, Xendit, Tripay, etc here
+                // window.location.href = "YOUR_PAYMENT_URL";
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
